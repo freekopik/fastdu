@@ -16,6 +16,22 @@ A high-performance, concurrent disk usage analyzer written in **Go**. Designed t
 * **Test Case:** Scanned a **290 GB** system drive (C:\) with hundreds of thousands of files.
 * **Execution Time:** **~6.7 seconds** on a standard NVMe SSD.
 
+## CLI Arguments & Flags
+
+The utility is designed to be "all-terrain": it understands both classic Unix-style flags and quick positional arguments.
+
+| Argument | Flag | Default | Description |
+|:--- |:--- |:--- |:--- |
+| **Path** | `-p` | `.` (current) | The directory you want to analyze. |
+| **Limit** | `-n` | `20` | Number of top results to display. |
+
+### Examples
+
+**Standard mode:**
+```bash
+# Scan C: drive for top 50 heavy items
+./fdu.exe /c 50
+
 
 
 ## Installation
