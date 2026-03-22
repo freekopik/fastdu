@@ -39,4 +39,4 @@ Ensure you have Go installed, then clone and build:
 ```bash
 git clone [https://github.com/freekopik/fastdu.git](https://github.com/freekopik/fastdu.git)
 cd fastdu
-go build -ldflags="-s -w" -o fdu.exe main.go
+go build -ldflags="-s -w" -o fdu.exe fastdu.go
